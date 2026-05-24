@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    font-family: "Montserrat", sans-serif;
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+
+#header1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: rgba(0, 0, 0, 0.04);
+
+    width: 22.5%;
+    height: 100vh;
+
+    position: sticky;
+    top: 0;
+
+    padding-top: 40px;
+}
+
+#inicio{
+    text-align: center;
+    list-style: none;
+    padding-left: 0;
+}
+
+#imagem{
+    height: 170px;
+    width: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#louie{
+    font-size: 27px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+li{
+    padding-top: 18px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.desativado a {
+        text-decoration: none;
+        color:gray;
+    }
+
+.desativado a:hover {
+        text-decoration: underline;
+        color: #000000;
+        transform: rotate(5deg);
+}
+
+.ativado{
+        text-decoration: underline;
+        color:black;
+    }
+
+#newsletter{
+        position: absolute;
+        bottom: 0;
+        margin-bottom: 50PX;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        left: 50%;
+    transform: translateX(-50%);
+    }
+
+#email{
+    margin-bottom: 13px;
+
+    color: rgba(0, 0, 0, 0.8);
+    font-weight: 500;
+}
+
+input.email{
+    width: 220px;
+    height: 50px;
+
+    border: 1px solid #ece4d5;
+    padding-left: 15px;
+
+    font-size: 14px;
+
+    background-color: white;
+}
+
+
+
+.principal {
+    width: 77.5%;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.topo {
+  background-color: #dac196; 
+  padding: 120px 80px 80px 80px;
+}
+
+.caminho {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.caminho a, .caminho span {
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 500;
+}
+
+.caminho a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.caminho a:hover {
+  text-decoration: underline;
+}
+
+.caminho span {
+  color: #000;
+}
+
+.topo h1 {
+  font-size: 48px;
+  color: #000;
+  font-weight: 700;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px 40px;
+  padding: 100px 80px;
+  background-color: #fff;
+}
+
+.bloco {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.circulo {
+  width: 100px;
+  height: 100px;
+  border: 1px solid #eaeaea;
+  border-radius: 50%;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #333;
+  background-color: #fafafa;
+}
+
+.bloco h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #000;
+  font-weight: 600;
+}
+
+.bloco p {
+  color: #888;
+  font-size: 15px;
+  line-height: 1.8;
+  font-weight: 400;
+  max-width: 280px;
+}
+
+footer{
+        width: 100%;
+        min-height: 45vh;
+    
+        background-color: #242423;
+    
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-start;
+    
+        margin-top: 120px;
+    
+        padding-top: 70px;
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+    
+    #footer1,
+    #footer2,
+    #footer3{
+        color: white;
+    
+        font-size: 18px;
+        font-weight: 700;
+    
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    
+        margin-bottom: 30px;
+    }
+    
+    
+    
+    .footer-coluna{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    
+    #recent-photos{
+        display: grid;
+        grid-template-columns: repeat(3, 85px);
+        gap: 5px;
+    }
+    
+    #recent-photos img{
+        width: 85px;
+        height: 85px;
+    
+        object-fit: cover;
+    }
+    
+    
+    .archives p{
+        color: rgba(255,255,255,0.7);
+    
+        margin-top: 15px;
+    
+        font-size: 16px;
+    }
+    
+    
+    
+    .contato p{
+        color: rgba(255,255,255,0.7);
+    
+        margin-top: 18px;
+    
+        font-size: 16px;
+    
+        line-height: 1.7;
+    }
+    
